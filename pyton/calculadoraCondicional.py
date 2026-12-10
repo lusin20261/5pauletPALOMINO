@@ -45,10 +45,35 @@ while True:
         print("el resultado de la divisioooooon",num1 / num2)
 
     elif opcion == "5":
-        num1 = input("ingresa el primr numerooooooooooooooooooo:")
+        num1 = input("ingresa el primr numero:")
         num1 = int(num1)
         num2 = input("ingrasa el segundo numero:")
         num2 = int(num2)
+        print("el resultado de la potencia es:",num1**num2 )
+
+    elif opcion == "6":
+
+        num1 = input("ingresa el primer numero :")   
+        num2 = int (num1)
+        num1 = input ("ingresa el segundo numero:")
+        num2 = int (num2)
+        print("el resultafo de la raiz es :", num1**(1/num2))
+
+    elif opcion == "7" :
+        print("¡Grracias po usar esta calculadora brooo!") 
+        break
+
+    else:
+        print("opcion incorrectaaa")
+
+
+
+print("=======================")   
+print("   gracias bro         ")   
+print("=======================")  
+        
+    
+
         
 
     
