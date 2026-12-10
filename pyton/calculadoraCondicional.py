@@ -54,8 +54,8 @@ while True:
     elif opcion == "6":
 
         num1 = input("ingresa el primer numero :")   
-        num2 = int (num1)
-        num1 = input ("ingresa el segundo numero:")
+        num1 = int (num1)
+        num2 = input ("ingresa el segundo numero:")
         num2 = int (num2)
         print("el resultafo de la raiz es :", num1**(1/num2))
 
